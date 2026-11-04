@@ -1,230 +1,270 @@
 ## Hi there 👋
 
-# Senior Software Engineer | AI & Software Solutions Architect | Technical Project Lead
+# Senior Software Engineer | Backend Developer | AI & Software Solutions Architect | Technical Project Lead
 
-> **Software engineering since 2009 · AI & computer vision · CAD & engineering simulation · Real-world system integration · Technical leadership**
+Software engineering since 2009 · Backend development · AI & computer vision · CAD & engineering simulation · Real-world system integration · Technical leadership
 
-I am a senior software engineer and technical project lead with professional IT experience dating back to 2009. My work spans software architecture, C/C++, Qt, mobile applications, AI and computer vision, enterprise systems, and software that interacts with physical equipment.
+I am a Senior Software Engineer and Technical Project Lead with professional experience in IT and software engineering since 2009.
 
-I also bring **five years of SolidWorks experience**, including ship-model design, supported by engineering analysis with **ANSYS Fluent (CFD)** and **COSMOS structural analysis**. I enjoy working across disciplines—understanding a real-world problem, designing a practical solution, and helping move it toward a working result.
+My experience spans software architecture, backend and application development, C/C++, Qt, mobile applications, AI and computer vision, enterprise systems, and software that interacts with physical equipment.
 
-My strongest professional advantage is **technical risk-solving**: identifying difficult problems early, resolving the core issue, and following through on the related issues that stand between a solution and a successful delivery.
+I also have five years of experience with SolidWorks, including ship-model design, as well as engineering simulation experience with ANSYS Fluent CFD and COSMOS structural analysis.
 
----
+One of my strongest advantages is technical problem-solving. I focus on identifying difficult problems, understanding their underlying causes, resolving the core issues, and following through on related technical and delivery challenges.
 
 ## At a Glance
 
-- **Software engineering:** Professional IT experience since 2009
-- **Core technologies:** C/C++, Qt/QML, Objective-C, Python, mobile and enterprise applications
-- **AI and perception:** OpenPose, OpenCV, pose estimation, image/video processing, AI-integrated applications
-- **CAD and simulation:** 5 years of SolidWorks; ANSYS Fluent CFD; COSMOS structural analysis
-- **System integration:** Mobile software, Bluetooth communication, low-level devices, real-time data visualization, machine-related workflows
-- **Leadership:** Project management, software architecture, technical leadership, mentoring and delivery-focused problem-solving
+- Software engineering experience since 2009
+- Backend development, application architecture, API integration, and database-driven applications
+- C/C++, Qt/QML, Objective-C, Python, mobile and enterprise applications
+- OpenPose, OpenCV, pose estimation, image/video processing, and AI-integrated applications
+- SolidWorks (5 years), ANSYS Fluent CFD, and COSMOS structural analysis
+- Mobile software, Bluetooth, low-level device communication, real-time data visualization, and machine-related workflows
+- Project management, software architecture, technical leadership, mentoring, and delivery-focused problem-solving
 
 ## What I Do
 
 | Area | Experience |
 |---|---|
-| **Software engineering** | C/C++, Qt/QML, Objective-C, Python, application architecture, algorithms and real-time processing |
-| **AI & computer vision** | OpenPose, OpenCV, pose estimation, image/video processing and AI-integrated applications |
-| **CAD & engineering analysis** | SolidWorks modeling and design, ANSYS Fluent CFD, COSMOS structural analysis |
-| **Machine/software integration** | Bluetooth-connected device workflows, high-volume machine-status visualization, software supporting operational equipment |
-| **Mobile development** | iOS and Android applications |
-| **Enterprise systems** | ERP, cargo/logistics, emergency-management and operational systems |
-| **Technical leadership** | Architecture, project coordination, mentoring, risk management and follow-through |
+| Software Engineering | C/C++, Qt/QML, Objective-C, Python, application architecture, algorithms, and real-time processing |
+| Backend Development | Backend services, API development and integration, application logic, database-driven applications, and system integration |
+| AI & Computer Vision | OpenPose, OpenCV, pose estimation, image/video processing, and AI-integrated applications |
+| CAD & Engineering Analysis | SolidWorks, ANSYS Fluent CFD, and COSMOS structural analysis |
+| Machine & Software Integration | Bluetooth, high-volume machine-status visualization, and software for operational equipment |
+| Mobile Development | iOS and Android applications |
+| Enterprise Systems | ERP, cargo/logistics, emergency-management, and operational systems |
+| Technical Leadership | Architecture, project coordination, mentoring, risk management, and technical problem-solving |
 
----
+## Backend Development
+
+I work on backend and application development with an emphasis on reliable services, maintainable architecture, and practical integration with other systems.
+
+My backend development interests and capabilities include:
+
+- Backend application and service development
+- REST API design, development, and integration
+- Application architecture and business logic
+- Database-driven applications and data processing
+- Frontend/backend integration
+- Enterprise workflows and system integration
+- Integrating AI capabilities into software applications
+- Trading-related service development
+
+**Technologies:** Python, PHP, Laravel, REST APIs, SQL, and database technologies.  
+*Specific technologies should be understood in the context of the projects where they were used.*
 
 ## Selected Project Portfolio
 
-| Project | Period | Role | Engineering Challenge / Contribution |
-|---|---:|---|---|
-| 🚢 **Cargo Management System** | 2018–2019 | Project Manager · Software Architect · Engineer | Designed project structure and software architecture, coordinated the team, and handled critical risks in a system involving software and operational equipment |
-| ⚓ **Port ERP Management System** | 2020–2023 | Project Manager · Technical Lead · Mentor | Supported a complex enterprise system through technical leadership, coordination and mentoring |
-| 🕺 **AI-Based Dance Pose Evaluation** | 2017 | Software / AI Developer | Used camera-based body-pose landmarks and reference joint angles to calculate an evaluation score from 0–10 |
-| 🧵 **Embroidery Machine Control System** | 2016 | Software Developer · System Designer | Connected mobile software with a low-level device over Bluetooth and used OpenGL to visualize large volumes of machine-status data |
-| 🚨 **Emergency System — Australia** | 2015 | Software Developer | Worked on a multi-platform system with web administration and Android/iOS client applications |
-| 🚌 **Bus Route Management System** | 2015 | Software Developer | Developed a route-management application using Vue.js, Ruby on Rails and MongoDB |
-| 📹 **Real-Time Video/Audio Application** | 2014 | Mobile / Real-Time Developer | Worked on mobile audio/video communication and reliable recording-data persistence when communication ended |
-| 🎮 **Flash Game Porting to Mobile** | 2012–2013 | Mobile Game Developer | Ported Flash-game experience to mobile platforms and developed hands-on C/C++ and Objective-C skills |
-| 📐 **CAD & Engineering Simulation** | — | CAD / Simulation Practitioner | Five years of SolidWorks experience, including ship-model design, with CFD analysis in ANSYS Fluent and structural analysis in COSMOS |
-
----
+| Project | Period | Role | Description |
+|---|---|---|---|
+| Port ERP Management System | 2020–2023 | Project Manager · Technical Lead · Mentor | Supported a complex enterprise system through technical leadership, development coordination, mentoring, and delivery support. |
+| Cargo Management System | 2018–2019 | Project Manager · Software Architect · Engineer | Designed the project structure and software architecture, coordinated the team, and handled critical technical risks in a system involving software and operational equipment. |
+| BC Trading Service Development | — | Backend / Service Developer | Trading-related service development, with a focus on backend services and system integration. |
+| AI-Based Dance Pose Evaluation | 2017 | Software / AI Developer | Used camera-based body-pose landmarks and reference joint angles to calculate an evaluation score from 0 to 10. |
+| Embroidery Machine Control System | 2016 | Software Developer · System Designer | Connected mobile software with a low-level device over Bluetooth and used OpenGL to visualize large volumes of machine-status data. |
+| Emergency System — Australia | 2015 | Software Developer | Developed a multi-platform system with web administration and Android/iOS client applications. |
+| Bus Route Management System | 2015 | Software Developer | Worked with Vue.js, Ruby on Rails, and MongoDB. |
+| Real-Time Video/Audio Application | 2014 | Mobile / Real-Time Developer | Developed mobile audio/video communication functionality and reliable recording-data persistence when communication ended. |
+| Flash Game Porting to Mobile | 2012–2013 | Mobile Game Developer | Ported Flash-game experiences to mobile platforms using C/C++ and Objective-C. |
+| CAD & Engineering Simulation | — | CAD / Simulation Practitioner | Five years of SolidWorks experience, including ship-model design, ANSYS Fluent CFD, and COSMOS structural analysis. |
 
 # Featured Case Studies
 
-## 🚢 Cargo Management System
+## 1. Port ERP Management System (2020–2023)
 
-**Period:** 2018–2019  
-**Role:** Project Manager · Software Architect · Engineer  
-**Domain:** Cargo / Port / Logistics
-
-I worked on a complex Cargo Management System involving software and physical equipment or operational units. My contribution combined project-level responsibility with hands-on engineering.
-
-- Designed the software architecture and overall project structure.
-- Coordinated the development team and aligned implementation work.
-- Worked hands-on as an engineer while managing project responsibilities.
-- Identified and addressed critical technical and delivery risks.
-- Worked through follow-on issues after the initial risks were resolved to help move the system toward its final result.
-
-**Why it matters:** This project demonstrates cross-functional technical leadership, architecture, practical engineering, and risk ownership in a complex operational environment. My role focused on software and system integration—not claiming to be the hardware designer.
-
-## 🕺 AI-Based Dance Pose Evaluation System
-
-**Period:** 2017  
-**Domain:** AI / Computer Vision / Education  
-**Role:** Software / AI Developer
-
-I developed an educational application that evaluates a dancer's body pose from camera input rather than relying solely on human testers. The system compares detected pose landmarks and joint angles with teacher-defined reference poses, then produces a score between **0 and 10**.
-
-### Processing Pipeline
-
-```text
-Camera Input
-    ↓
-OpenPose / Pose Detection
-    ↓
-Body-Pose Landmarks
-    ↓
-Joint-Angle Calculation
-    ↓
-Comparison with Reference Poses
-    ↓
-Evaluation Score (0–10)
-```
-
-**Technologies:** Python, Qt, OpenPose, OpenCV, computer vision, pose estimation and algorithm development.
-
-The application was built for Windows using Qt, with a structure that could support further cross-platform development. This project is a relevant example of turning visual input into measurable, application-level decisions.
-
-## 🧵 Embroidery Machine Control System
-
-**Period:** 2016  
-**Domain:** Manufacturing / Machine Integration  
-**Role:** Software Developer · System Designer
-
-I worked on a mobile control/monitoring solution that communicated with a low-level device associated with an embroidery machine through Bluetooth.
-
-The core challenge was not simply establishing Bluetooth communication. It was **processing and displaying a large volume of machine-status data in real time**, including the current sewing status. I addressed the visualization challenge using **OpenGL**.
-
-### System Concept
-
-```text
-Machine / Low-Level Device
-          ↓
- Bluetooth Communication
-          ↓
-    Mobile Application
-          ↓
- Real-Time Status Processing
-          ↓
-    OpenGL Visualization
-```
-
-**Technologies:** Mobile development, Bluetooth communication, OpenGL, real-time data processing and visualization.
-
-**Why it matters:** This is a concrete example of software working with a physical machine, where responsiveness and efficient rendering were central engineering concerns. The description reflects my software and integration contribution; it does not imply that I designed the machine's PCB or electrical hardware.
-
-## 📐 CAD Design & Engineering Simulation
-
-**Experience:** 5 years  
-**Tools:** SolidWorks, ANSYS Fluent, COSMOS
-
-I have five years of experience using SolidWorks to create and work with 3D engineering models, including ship models and designs. I have also used simulation tools to study model behavior:
-
-- **SolidWorks:** 3D modeling and mechanical design.
-- **ANSYS Fluent:** Computational fluid dynamics (CFD) analysis.
-- **COSMOS:** Structural analysis and simulation.
-
-Although ship modeling is part of my experience, my interest is broader than the marine sector. These skills are relevant to general CAD modeling, design refinement, engineering visualization, and simulation-supported problem solving.
-
-I combine this mechanical-design background with software engineering and AI experience, which can be useful for multidisciplinary projects where models, engineering data, and software workflows intersect.
-
-## ⚓ Port ERP Management System
-
-**Period:** 2020–2023  
 **Role:** Project Manager · Technical Lead · Mentor
 
-I contributed to a port enterprise resource planning system, providing technical leadership, coordinating development work, and mentoring team members. This project built on my experience with complex enterprise and operational software.
+Worked on a complex enterprise resource planning system supporting port-related business operations.
 
-**Focus areas:** Enterprise application development, technical coordination, architecture decisions, mentoring and delivery support.
+My responsibilities included:
 
-## 🚨 Emergency System — Australian Business
+- Technical leadership and development coordination
+- Supporting software architecture and technical decisions
+- Mentoring and supporting development team members
+- Helping resolve technical challenges
+- Supporting project delivery and cross-functional collaboration
 
-**Period:** 2015  
-**Domain:** Emergency Management  
+This project strengthened my experience in enterprise application development, technical leadership, and managing complex software development work.
+
+## 2. Cargo Management System (2018–2019)
+
+**Role:** Project Manager · Software Architect · Engineer
+
+Worked on a cargo management system involving port, cargo, and logistics operations.
+
+My contributions included:
+
+- Designing the project structure and software architecture
+- Coordinating the development team
+- Taking part in hands-on engineering
+- Identifying and resolving critical technical and delivery risks
+- Following through on related issues to keep the project moving toward its objectives
+
+The project involved software and operational equipment integration. My contribution was focused on software and system integration, not hardware design.
+
+## 3. BC Trading Service Development
+
+**Role:** Backend / Service Developer
+
+Worked on trading-related service development.
+
+The project is included here to highlight my backend development experience and interest in building software services for trading applications.
+
+**Focus areas:**
+- Backend and service development
+- Trading-related application workflows
+- Service architecture and integration
+
+*Project dates, technology stack, framework details, and specific responsibilities can be added once confirmed.*
+
+## 4. AI-Based Dance Pose Evaluation System (2017)
+
+**Role:** Software / AI Developer
+
+Developed an educational application that evaluates a dancer's pose using camera-based body-pose detection.
+
+The system compared detected body landmarks and joint angles against reference values defined by a teacher, then calculated an evaluation score from 0 to 10.
+
+**Processing pipeline:**
+
+Camera → OpenPose → Body Landmarks → Joint Angles → Reference Comparison → Evaluation Score
+
+**Technologies:**
+- Python
+- Qt
+- OpenPose
+- OpenCV
+
+The application was developed for Windows using Qt, with potential for cross-platform extension.
+
+## 5. Embroidery Machine Control System (2016)
+
+**Role:** Software Developer · System Designer
+
+Worked on a mobile control and monitoring solution for an embroidery machine.
+
+The application communicated with a low-level device over Bluetooth and displayed large volumes of machine-status data in real time.
+
+**Key areas:**
+- Mobile-to-device communication over Bluetooth
+- Machine control and monitoring
+- Real-time status visualization
+- OpenGL-based graphics and data display
+
+My contribution focused on software design and integration, rather than PCB or electrical hardware design.
+
+## 6. CAD Design & Engineering Simulation
+
+**Experience:** Five years
+
+Worked with SolidWorks for mechanical modeling and design, including ship-model design.
+
+Also gained experience with:
+
+- ANSYS Fluent for computational fluid dynamics (CFD)
+- COSMOS for structural analysis
+- 3D mechanical modeling and engineering design
+
+My interest in engineering applications extends beyond the marine industry.
+
+## 7. Emergency System — Australian Business (2015)
+
 **Role:** Software Developer
 
-I worked on a multi-platform emergency-management system comprising a web administration platform and Android/iOS client applications.
+Worked on a multi-platform emergency-management system with web administration and mobile client applications.
 
-**Technologies and components:** MEAN stack, AngularJS, Ruby, Android, iOS and desktop application development.
+**Technologies and platforms included:**
+- MEAN stack
+- AngularJS
+- Ruby
+- Android
+- iOS
+- Desktop applications
 
-The project involved software across multiple platforms, with the different client and administration components forming parts of a broader system.
+## 8. Real-Time Video/Audio Application (2014)
 
-## 📹 Real-Time Video / Audio Application
-
-**Period:** 2014  
-**Domain:** Real-Time Communication  
 **Role:** Mobile / Real-Time Developer
 
-I worked on a mobile application using OpenTok-style real-time audio/video communication. One important engineering risk was ensuring that recording data was saved reliably when a communication session ended.
+Worked on a real-time audio and video communication application.
 
-**Technologies:** OpenTok, iOS, Android, Objective-C, C/C++, audio/video processing, real-time systems and data persistence.
+One important technical challenge was ensuring that recording data was reliably persisted when a communication session ended.
 
-## 🚌 Bus Route Management System
+**Technologies and areas:**
+- OpenTok
+- iOS and Android
+- Objective-C
+- C/C++
+- Audio/video communication
+- Real-time systems
+- Data persistence
 
-**Period:** 2015  
-**Domain:** Transportation / Web Application
+## 9. Bus Route Management System (2015)
 
-Worked on a bus-route management application using:
+**Role:** Software Developer
 
+Worked on a bus route management system.
+
+**Technologies:**
 - Vue.js
 - Ruby on Rails
 - MongoDB
 
-## 🎮 Flash Game Porting to Mobile
+## 10. Flash Game Porting to Mobile (2012–2013)
 
-**Period:** 2012–2013  
-**Domain:** Mobile Gaming
+**Role:** Mobile Game Developer
 
-Worked on porting Flash-game experience to mobile platforms. This period was an important part of my hands-on mobile development journey, including practical use of C/C++ and Objective-C.
+Worked on porting Flash games to mobile platforms.
 
----
+**Technologies:**
+- C/C++
+- Objective-C
+- Mobile application development
 
 ## Technical Skills
 
 ### Software Engineering
-- C / C++
-- Qt / QML
+- C/C++
+- Qt/QML
 - Objective-C
 - Python
-- Software architecture and application design
-- Algorithms and real-time processing
+- Software architecture
+- Algorithms and data structures
+- Real-time processing
+
+### Backend Development
+- Backend application and service development
+- REST API development and integration
+- Application architecture and business logic
+- Database-driven applications
+- Data processing and system integration
+- PHP and Laravel
+- Python-based development
+- SQL and database technologies
 
 ### AI & Computer Vision
 - OpenPose
 - OpenCV
 - Human pose estimation
-- Image and video processing
+- Image/video processing
 - AI-integrated applications
-- TensorFlow / NLP study
+- TensorFlow and NLP study
 
 ### CAD & Engineering Simulation
-- SolidWorks — 5 years
+- SolidWorks (5 years)
 - 3D mechanical modeling and design
-- ANSYS Fluent — CFD
-- COSMOS — structural analysis
+- ANSYS Fluent CFD
+- COSMOS structural analysis
 
 ### System Integration & Graphics
-- Bluetooth communication with low-level devices
+- Bluetooth communication
 - OpenGL
 - Real-time status visualization
 - High-volume data display
-- Software workflows involving physical equipment
+- Workflows involving physical equipment
 
 ### Mobile & Enterprise Development
 - iOS and Android
-- MEAN stack / AngularJS
+- MEAN stack/AngularJS
 - Vue.js
 - Ruby on Rails
 - MongoDB
@@ -234,50 +274,50 @@ Worked on porting Flash-game experience to mobile platforms. This period was an 
 - Project management
 - Software architecture
 - Technical leadership and mentoring
-- Technical risk identification and resolution
+- Risk identification and resolution
 - Team coordination
-- Cross-functional problem solving
-
----
+- Cross-functional problem-solving
 
 ## How I Approach Difficult Problems
 
-I focus on the full path from understanding a problem to helping deliver a working result.
+I believe that solving difficult technical problems requires more than simply writing code.
 
-```text
-Understand the Real-World Need
-             ↓
-Identify Technical and Delivery Risks
-             ↓
-Design a Practical Approach
-             ↓
-Implement and Validate
-             ↓
-Resolve Follow-On Problems
-             ↓
-Move Toward the Final Result
-```
+My approach is to understand the actual need, identify risks, design a practical solution, implement and validate it, and continue addressing related issues until the project moves toward its intended result.
 
-I do not consider the first fix to be the end of a difficult engineering task. I try to understand what else could prevent the solution from working, address those issues, and keep the project moving.
+**My problem-solving process:**
 
-My personal motto is **“Nothing is Impossible.”** For me, it means approaching difficult problems with persistence, practical thinking, and a willingness to learn.
+Understand the Need → Identify Risks → Design the Approach → Implement & Validate → Resolve Follow-On Problems → Move Toward the Result
+
+My personal motto:
+
+**Nothing is Impossible.**
 
 ## Current Professional Direction
 
-I am interested in work that brings together strong software engineering, applied AI, and practical engineering problems, including:
+I am interested in opportunities involving:
 
-- Senior Software Engineer
-- AI Application Engineer
-- Software / AI Solutions Architect
-- Technical Project Lead
-- Computer Vision Engineer
+- Senior Software Engineering
+- Backend Development
+- AI Application Engineering
+- Software / AI Solutions Architecture
+- Technical Project Leadership
+- Computer Vision Engineering
 - CAD / Simulation and software-integrated engineering projects
-- Robotics software and physical-AI applications where my software and machine-integration experience is relevant
+- Robotics software and physical-AI applications
+- Trading-related backend services and software systems
 
-My strongest established experience is in software engineering, AI/computer vision applications, technical leadership, CAD modeling and simulation. I am interested in expanding these strengths into new multidisciplinary applications without overstating experience in electronics or embedded hardware design.
+My strongest established experience is in software engineering, AI and computer vision, technical leadership, CAD/simulation, and software integration.
+
+I am particularly interested in solving challenging engineering problems and building practical software systems. I also aim to continue expanding my backend development and trading-service experience.
+
+I prefer to represent my experience accurately rather than overstate expertise in electronics or embedded hardware design.
 
 ## Portfolio Notes
 
-Some projects were developed for employers or clients and cannot be published as source code. This portfolio therefore focuses on the engineering problems, my personal contributions, the technologies involved, and the decisions made. Proprietary source code and confidential client information are not included.
+Some projects were developed for clients or organizations and may contain proprietary information.
 
-**GitHub:** [github.com/jingeh02](https://github.com/jingeh02)
+This portfolio focuses on the technical challenges, my contributions, technologies, and engineering decisions without disclosing confidential information or proprietary source code.
+
+---
+
+Thanks for visiting my profile!
