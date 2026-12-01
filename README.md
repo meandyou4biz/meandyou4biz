@@ -14,7 +14,7 @@ One of my strongest advantages is technical problem-solving. I focus on identify
 
 - Software engineering experience since 2009
 - Backend development, application architecture, API integration, and database-driven applications
-- C/C++, Qt/QML, Objective-C, Python, mobile and enterprise applications
+- C/C++, Python, Java, Kotlin, Swift, Qt/QML, mobile and enterprise applications
 - OpenPose, OpenCV, pose estimation, image/video processing, and AI-integrated applications
 - SolidWorks (5 years), ANSYS Fluent CFD, and COSMOS structural analysis
 - Mobile software, Bluetooth, low-level device communication, real-time data visualization, and machine-related workflows
@@ -24,7 +24,7 @@ One of my strongest advantages is technical problem-solving. I focus on identify
 
 | Area | Experience |
 |---|---|
-| Software Engineering | C/C++, Qt/QML, Objective-C, Python, application architecture, algorithms, and real-time processing |
+| Software Engineering | C/C++, Qt/QML, Python, Rust, application architecture, algorithms, and real-time processing |
 | Backend Development | Backend services, API development and integration, application logic, database-driven applications, and system integration |
 | AI & Computer Vision | OpenPose, OpenCV, pose estimation, image/video processing, and AI-integrated applications |
 | CAD & Engineering Analysis | SolidWorks, ANSYS Fluent CFD, and COSMOS structural analysis |
