@@ -190,7 +190,7 @@ One important technical challenge was ensuring that recording data was reliably 
 **Technologies and areas:**
 - OpenTok
 - iOS and Android
-- Objective-C
+- Objective-C, Swift, Java, Kotlin
 - C/C++
 - Audio/video communication
 - Real-time systems
@@ -215,7 +215,7 @@ Worked on porting Flash games to mobile platforms.
 
 **Technologies:**
 - C/C++
-- Objective-C
+- Objective-C, Swift, Java, Kotlin
 - Mobile application development
 
 ## Technical Skills
@@ -223,7 +223,7 @@ Worked on porting Flash games to mobile platforms.
 ### Software Engineering
 - C/C++
 - Qt/QML
-- Objective-C
+- Java, Kotlin, Swift, Objective-C
 - Python
 - Software architecture
 - Algorithms and data structures
