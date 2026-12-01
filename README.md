@@ -1,6 +1,4 @@
-## Hi there 👋
-
-# Senior Software Engineer | Backend Developer | AI & Software Solutions Architect | Technical Project Lead
+# Senior Software Engineer | Technical Project Lead
 
 Software engineering since 2009 · Backend development · AI & computer vision · CAD & engineering simulation · Real-world system integration · Technical leadership
 
