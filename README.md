@@ -1,6 +1,6 @@
 # Senior Software Engineer | Backend & Mobile
 
-Software engineer since 2009. I build backend services and mobile apps, integrate them with real-world systems, and lead the teams that deliver them.
+Software engineer since 2012. I build backend services and mobile apps, integrate them with real-world systems, and lead the teams that deliver them.
 
 I’m looking for senior backend and software engineering roles.
 
