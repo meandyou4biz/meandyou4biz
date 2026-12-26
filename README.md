@@ -1,48 +1,50 @@
-# Senior Software Engineer | Backend & Mobile
+# Jinge Huang
 
-Software engineer since 2012. I build backend services and mobile apps, integrate them with real-world systems, and lead the teams that deliver them.
+**Hands-on engineering lead · Backend systems, AI and reliability**
 
-I’m looking for senior backend and software engineering roles.
+I’ve led teams of 12–15 developers while continuing to write code, review changes and support production systems. My background is in C and C++. These days I also build backend services with TypeScript and Node.js and run SaaS applications on AWS.
 
-## Skills
-
-- **Backend:** Python, PHP/Laravel, Ruby on Rails, REST APIs, SQL, MongoDB
-- **Mobile:** iOS and Android (Swift, Objective-C, Kotlin, Java)
-- **Systems:** C/C++, Qt/QML, Rust, Bluetooth, OpenGL, real-time processing
-- **AI and computer vision:** OpenPose, OpenCV, pose estimation
-- **Leadership:** software architecture, project management, mentoring, risk management
+I like bugs that only show up when two things happen at the same time. One of my favorites was figuring out what should happen when a user clicks **Stop** just as a background job starts.
 
 ## Selected work
 
-### Port ERP Management System (2020–2023)
-*Project Manager, Technical Lead, Mentor*
+### Triton · Open-source AI desktop application
 
-Led technical work on a complex ERP system for port operations: coordinated development, supported architecture decisions, mentored team members and helped deliver the project.
+I worked on cancellation and process cleanup. The challenge was to stop the right background jobs without interrupting unrelated work. I tracked which workflow owned each job and added cleanup for child processes during shutdown. I wrote 31 tests for workflow cancellation and 24 for background jobs.
 
-### Cargo Management System (2018–2019)
-*Project Manager, Software Architect, Engineer*
+### SaaS and browser automation
 
-Designed the project structure and software architecture, coordinated the team, wrote code, and resolved critical technical and delivery risks in a system connected to operational equipment.
+I operated software for paying customers, managed AWS deployments and investigated production incidents. I also used Playwright for browser automation and data collection. One issue I worked on was making sure Chrome shut down after a task without closing someone’s own browser session.
 
-### Embroidery Machine Control System (2016)
-*Software Developer, System Designer*
+### Port ERP · Technical lead
 
-Built a mobile app that communicated with the machine over Bluetooth and used OpenGL to visualize large volumes of status data in real time.
+Port staff asked for more fields to enter cargo and logistics information. When we traced the data across modules, we found that we could reuse some values and calculate others. That cut manual entry in a system the port used every day.
 
-### Real-Time Video/Audio Application (2014)
-*Mobile and Real-Time Developer*
+## How I work
 
-Developed audio and video communication on iOS and Android, and made sure recording data was saved reliably when a session ended.
+I work directly with customers to understand what they’re trying to do. With my team, I like to turn tricky bugs into small examples we can reproduce and learn from together.
 
-## Other projects
+I use Claude Code and Codex to explore unfamiliar code, try solutions and review changes. When an AI suggests a fix, I want to know why it works and see a test that fails before the change and passes afterward.
 
-- **AI dance pose evaluation (2017):** scored poses from 0 to 10 against a teacher’s reference joint angles (Python, Qt, OpenPose, OpenCV).
-- **Emergency system, Australia (2015):** web administration with Android and iOS clients.
-- **Bus route management (2015):** Vue.js, Ruby on Rails, MongoDB.
-- **Flash game porting (2012–2013):** brought Flash games to mobile platforms.
+## Tools I use
 
-## Also
+| Area | Technologies |
+| --- | --- |
+| Languages and web | C, C++, TypeScript, JavaScript, Python, SQL, Vue.js |
+| Backend and data | Node.js, REST APIs, PostgreSQL, MongoDB, SQLite |
+| Infrastructure and testing | AWS, Docker, Linux, CI/CD, Playwright |
+| Computer vision | OpenCV, OpenPose |
 
-Five years of SolidWorks experience, including ship-model design, plus ANSYS Fluent (CFD) and COSMOS (structural analysis).
+<details>
+<summary>Earlier work in mobile, hardware and real-time systems</summary>
 
-*Some projects were built for clients and are proprietary, so their source code isn’t published.*
+- **Cargo management** — Designed software that connected logistics workflows to operational equipment.
+- **Dance pose evaluation** — Used Python, Qt, OpenPose and OpenCV to compare joint angles with a reference pose and score movements from 0 to 10.
+- **Embroidery machine control** — Built a mobile app that communicated over Bluetooth and displayed real-time machine status with OpenGL.
+- **Audio and video** — Developed real-time communication features on iOS and Android and worked on saving recordings reliably when sessions ended.
+- **Other projects** — Built web and mobile tools for emergency management and bus routes, and ported Flash games to mobile devices.
+- **Engineering design** — Worked with SolidWorks, ANSYS Fluent and COSMOS on ship models and engineering analysis.
+
+</details>
+
+Some of my work was built for employers and clients. I describe those projects here without publishing proprietary code.
